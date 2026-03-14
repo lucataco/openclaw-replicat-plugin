@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-replicate",
+  "version": "0.1.0",
+  "description": "Replicate plugin for OpenClaw — search, explore, and run ML models",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  }
+}

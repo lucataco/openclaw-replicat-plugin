@@ -1,0 +1,24 @@
+{
+  "id": "replicate",
+  "name": "Replicate",
+  "description": "Search, explore, and run ML models on Replicate",
+  "version": "0.1.0",
+  "skills": ["skills/replicate"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiToken": {
+        "type": "string",
+        "description": "Replicate API token (r8_...)"
+      }
+    }
+  },
+  "uiHints": {
+    "apiToken": {
+      "label": "Replicate API Token",
+      "placeholder": "r8_...",
+      "sensitive": true
+    }
+  }
+}
